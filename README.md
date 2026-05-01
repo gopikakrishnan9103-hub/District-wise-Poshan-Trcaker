@@ -1,0 +1,1 @@
+This project focuses on performing Exploratory Data Analysis (EDA) on the Poshan Tracker dataset to uncover meaningful insights related to beneficiary distribution, infrastructure availability, and regional performance.
